@@ -25,7 +25,11 @@ check(uploadSigningProperties.none { it.isPresent } || uploadSigningConfigured) 
 
 android {
     namespace = "com.maddogwarner.essential8kb"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId = "com.maddogwarner.essential8kb"
